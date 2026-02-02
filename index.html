@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recreate - Aroma Vanila Nusantara</title>
+    <meta name="description" content="Parfum Recreate Aroma Vanila Nusantara. Tahan 16 Jam, Unisex, Harga Promo Spesial.">
+    
+    <!-- Tailwind CSS (CDN for standalone usage) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Config for Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fdf8f6',
+                            100: '#f2e8e5',
+                            500: '#b08d55', // Gold/Brownish for Vanilla
+                            600: '#8c6b3d',
+                            900: '#2d241e', // Dark Coffee
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="font-sans text-brand-900 bg-brand-50 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-effect border-b border-brand-100" id="navbar">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-serif text-2xl font-bold tracking-wider text-brand-900">RECREATE</span>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#produk" class="text-brand-900 hover:text-brand-500 px-3 py-2 text-sm font-medium transition">Tentang</a>
+                    <a href="#keunggulan" class="text-brand-900 hover:text-brand-500 px-3 py-2 text-sm font-medium transition">Keunggulan</a>
+                    <a href="#testimoni" class="text-brand-900 hover:text-brand-500 px-3 py-2 text-sm font-medium transition">Review</a>
+                </div>
+                <div>
+                    <a href="#beli-sekarang" class="bg-brand-900 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-brand-600 transition shadow-lg">
+                        Pesan Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Copywriting Hero -->
+                <div class="text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center px-3 py-1 rounded-full bg-brand-100 text-brand-600 text-xs font-bold uppercase tracking-wide mb-2">
+                        🔥 Best Seller: Aroma Vanila Nusantara
+                    </div>
+                    <h1 class="text-4xl lg:text-6xl font-serif font-bold leading-tight text-brand-900">
+                        Wangi Mewah yang <br>
+                        <span class="text-brand-500 italic">Menemanimu Seharian</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Rasakan kehangatan aroma Vanila khas Nusantara. Parfum <strong>Unisex</strong> dengan ketahanan hingga <strong>16 Jam</strong>. Kemewahan kini lebih terjangkau.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="#beli-sekarang" class="inline-flex justify-center items-center px-8 py-4 border border-transparent text-base font-bold rounded-full text-white bg-brand-500 hover:bg-brand-600 shadow-xl hover:shadow-2xl transition transform hover:-translate-y-1">
+                            Ambil Promo 65rb
+                            <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                        </a>
+                        <a href="#produk" class="inline-flex justify-center items-center px-8 py-4 border border-brand-200 text-base font-medium rounded-full text-brand-900 bg-white hover:bg-gray-50 transition">
+                            Lihat Detail
+                        </a>
+                    </div>
+                    <div class="pt-4 flex items-center justify-center lg:justify-start gap-2 text-sm text-gray-500">
+                        <div class="flex text-yellow-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span>Disukai 1000+ Pengguna</span>
+                    </div>
+                </div>
+
+                <!-- Product Image Mockup -->
+                <div class="relative mx-auto w-full max-w-md lg:max-w-full">
+                    <div class="absolute top-0 -left-4 w-72 h-72 bg-brand-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute top-0 -right-4 w-72 h-72 bg-yellow-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white animate-float">
+                        <!-- Placeholder Image using Unsplash (Perfume generic) -->
+                        <img src="https://images.unsplash.com/photo-1594035910387-406691aa6981?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Parfum Recreate Vanila Nusantara" class="w-full h-auto object-cover transform hover:scale-105 transition duration-500">
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-4 py-2 rounded-lg shadow-lg">
+                            <p class="text-xs text-gray-500 uppercase font-bold">Netto</p>
+                            <p class="font-serif font-bold text-brand-900">30 ml</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Keunggulan -->
+    <section id="keunggulan" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-serif font-bold text-brand-900 mb-4">Kenapa Harus Recreate?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Diformulasikan khusus untuk iklim tropis Indonesia, memberikan wangi yang konsisten dan memikat.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-100 text-center hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-brand-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i data-lucide="clock" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Tahan 16 Jam</h3>
+                    <p class="text-sm text-gray-600">Formulasi High Concentrate (EDF) yang menempel kuat di kulit dan pakaian seharian.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-100 text-center hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-brand-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i data-lucide="droplets" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Aroma Vanila Nusantara</h3>
+                    <p class="text-sm text-gray-600">Karakter wangi manis, hangat, dan creamy yang tidak bikin pusing (soft & elegant).</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-100 text-center hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-brand-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i data-lucide="users" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Unisex Perfume</h3>
+                    <p class="text-sm text-gray-600">Wangi yang versatile. Cocok digunakan pria maupun wanita untuk segala aktivitas.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-100 text-center hover:shadow-lg transition duration-300">
+                    <div class="w-14 h-14 bg-brand-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i data-lucide="pocket" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Travel Size 30ml</h3>
+                    <p class="text-sm text-gray-600">Botol compact yang mudah dibawa ke kantor, gym, atau traveling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scent Notes / Description -->
+    <section id="produk" class="py-20 bg-brand-900 text-white relative overflow-hidden">
+        <!-- Decoration BG -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-brand-500 rounded-full opacity-10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 bg-brand-500 rounded-full opacity-10 blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVMbZRq-Jd2FOxmy8XbVgLGYzuAxvbBExcLf4cL0-Bl-1JXEZrEI7TtYicyv9jGC3CyAeheSmzyQkqmiMtkwOHrQD9ns336FOJQpc54H9ZfkapceXIn5DBfo-B1UEZrQUS24_-5qq2snsIgAMk-LiaaembXQo5wAcfhSOnKLe_ZH9deWLNK4TcGAix_40/s320/10bd4b99-af5f-4b9e-9eba-2ad6ae1890d1_VELVET_ROUGE.png" alt="Estetika Vanila" class="rounded-lg shadow-2xl opacity-90 hover:opacity-100 transition duration-500">
+                </div>
+                <div class="order-1 md:order-2">
+                    <h2 class="text-3xl lg:text-4xl font-serif font-bold mb-6">Karakter Aroma</h2>
+                    <p class="text-brand-100 mb-8 leading-relaxed">
+                        Recreate Vanila Nusantara bukan sekadar parfum vanila biasa. Kami mengekstrak esensi rempah Indonesia untuk menciptakan wangi yang mewah, menenangkan, dan berkarakter.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-white/10 p-2 rounded-lg mr-4">
+                                <span class="text-xl">🌰</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-brand-500">Top Notes</h4>
+                                <p class="text-sm text-gray-300">Sweet Vanilla, Fresh Bergamot</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-white/10 p-2 rounded-lg mr-4">
+                                <span class="text-xl">🌸</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-brand-500">Middle Notes</h4>
+                                <p class="text-sm text-gray-300">Coconut, Floral Hints</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-white/10 p-2 rounded-lg mr-4">
+                                <span class="text-xl">🪵</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-brand-500">Base Notes</h4>
+                                <p class="text-sm text-gray-300">Warm Amber, Musk, Woody</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Offer Section -->
+    <section id="beli-sekarang" class="py-24 bg-gradient-to-b from-brand-50 to-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-5xl font-serif font-bold text-brand-900 mb-4">Promo Spesial Hari Ini</h2>
+            <p class="text-gray-600 mb-10">Dapatkan wangi mewah jutaan dengan harga puluhan ribu saja.</p>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border-2 border-brand-100 transform hover:scale-[1.02] transition duration-300 relative">
+                <!-- Ribbon Label -->
+                <div class="absolute top-0 right-0">
+                    <div class="bg-red-500 text-white text-xs font-bold px-8 py-2 transform rotate-45 translate-x-8 translate-y-4 shadow-md">
+                        DISKON 35%
+                    </div>
+                </div>
+
+                <div class="p-8 md:p-12">
+                    <div class="uppercase tracking-wide text-sm text-brand-500 font-bold mb-2">Recreate Eau de Parfum</div>
+                    <h3 class="text-3xl font-serif font-bold text-brand-900 mb-6">Vanila Nusantara (30ml)</h3>
+                    
+                    <div class="flex justify-center items-center gap-4 mb-8">
+                        <span class="text-gray-400 line-through text-2xl">Rp 100.000</span>
+                        <span class="text-5xl font-bold text-brand-900">Rp 65.000</span>
+                    </div>
+
+                    <div class="space-y-3 mb-8 text-left max-w-xs mx-auto text-gray-600">
+                        <div class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-2"></i> <span>Ketahanan 16 Jam (EDF)</span></div>
+                        <div class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-2"></i> <span>Aroma Premium & Tidak Menyengat</span></div>
+                        <div class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-2"></i> <span>Garansi Wangi Tahan Lama</span></div>
+                    </div>
+
+                    <!-- Main CTA Button -->
+                    <a href="https://wa.me/6285363240365?text=Halo%20Recreate,%20saya%20mau%20pesan%20Parfum%20Vanila%20Nusantara%20promo%2065rb" 
+                       target="_blank"
+                       class="block w-full bg-green-600 hover:bg-green-700 text-white font-bold text-xl py-5 rounded-xl shadow-lg hover:shadow-green-500/30 transition duration-300 flex items-center justify-center gap-3 animate-pulse-slow">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        Beli Lewat WhatsApp
+                    </a>
+                    
+                    <p class="mt-4 text-xs text-gray-500">
+                        *Stok terbatas. Promo dapat berakhir sewaktu-waktu.
+                    </p>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 border-t border-gray-100">
+                    <div class="flex items-center justify-center gap-2 text-sm text-gray-600">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-brand-500"></i>
+                        <span>Pengiriman aman ke seluruh Indonesia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ & Footer -->
+    <footer class="bg-brand-900 text-brand-100 py-12 border-t border-brand-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8">
+            <div>
+                <span class="font-serif text-2xl font-bold tracking-wider text-white">RECREATE</span>
+                <p class="mt-4 text-sm text-gray-400 max-w-sm">
+                    Menghadirkan keharuman kelas dunia dengan sentuhan lokal. Parfum berkualitas tinggi yang dapat diakses oleh siapa saja.
+                </p>
+            </div>
+            <div class="text-left md:text-right">
+                <h4 class="font-bold text-white mb-4">Hubungi Kami</h4>
+                <p class="mb-2"><i data-lucide="phone" class="w-4 h-4 inline mr-2"></i> 0853-6324-0365</p>
+                <p class="mb-2"><i data-lucide="map-pin" class="w-4 h-4 inline mr-2"></i> Indonesia</p>
+                <div class="mt-6 flex justify-start md:justify-end gap-4">
+                    <a href="#" class="hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-white transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 mt-12 pt-8 border-t border-brand-800 text-center text-xs text-gray-500">
+            &copy; 2024 Recreate Perfume. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Mobile CTA -->
+    <div class="fixed bottom-4 left-4 right-4 z-40 md:hidden">
+        <a href="https://wa.me/6285363240365?text=Halo%20Recreate,%20saya%20mau%20pesan%20Parfum%20Vanila%20Nusantara%20promo%2065rb" 
+           class="flex items-center justify-center w-full bg-green-600 text-white font-bold py-4 rounded-full shadow-2xl hover:bg-green-700 transition">
+           <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i>
+           Pesan via WhatsApp (65rb)
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md', 'bg-white/90');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('shadow-md', 'bg-white/90');
+                navbar.classList.add('bg-transparent');
+            }
+        });
+
+        // Add slow pulse animation custom via JS style injection for compatibility
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes pulse-slow {
+                0%, 100% { opacity: 1; transform: scale(1); }
+                50% { opacity: .95; transform: scale(0.98); }
+            }
+            .animate-pulse-slow {
+                animation: pulse-slow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
